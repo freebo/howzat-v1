@@ -1,7 +1,7 @@
 {
   "version": "1.1-external-test",
   "site": "howzat-v1",
-  "sourceSha": "76349f9cb2005ad03c4dcbe49a232aa90d859d4e",
+  "sourceSha": "2915044515cbd2a6e55deeeeb04c7db34272b224",
   "entry": "index.html",
-  "issue": 118
+  "base": "/howzat-v1/"
 }
